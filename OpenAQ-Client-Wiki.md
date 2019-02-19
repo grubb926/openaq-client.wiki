@@ -48,5 +48,23 @@ In order to run the client, build the application (ensure that your environment 
 
 Once built you can either use you IDE to run the app (if it has spring integration e.g. Intellij Ulitimate edition) or you can run the jar using the following command java -jar openaq-client-0.0.1-SNAPSHOT.jar
 
+When the app has begun running, go to localhost:8080/cities in a browser. The following screen should display:
+
+![](https://github.com/grubb926/openaq-client/blob/master/src/main/resources/Capture.JPG)
+
+Enter a valid city (bear in mind that the api will expect an exact match, I had added functionality to trim and proper case the incoming String, however that rule only applied to GB city names that the API accepted so it was removed).
+
+Some example valid city names:
+
+London
+Manchester
+Liverpool
+Yorkshire
+WASHINGTON
+Allentown-Bethlehem-Easton
+衢州市
+
+
+
 
 
