@@ -57,11 +57,17 @@ Enter a valid city (bear in mind that the api will expect an exact match, I had 
 Some example valid city names:
 
 London
+
 Manchester
+
 Liverpool
+
 Yorkshire
+
 WASHINGTON
+
 Allentown-Bethlehem-Easton
+
 衢州市
 
 
