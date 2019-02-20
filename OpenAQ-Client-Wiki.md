@@ -12,7 +12,7 @@ As the primary requirement was to display the air quality results for a given ci
 
 > Potential features the client could be extended to include for example, storing of requests and replaying them
 
-was detailed, this has not been implemented as the use of 'could be' led me to believe that this is more for reiterating the need for the app to be extensible , however the application has been built with this in mind and requests are passed from the front end as a Request object which could be stored based upon the requirement(for example within the session or if a user system was introduced maybe stored in a db).
+was detailed, this has not been implemented as the use of 'could be' led me to believe that this is more for reiterating the need for the app to be extensible , however the application has been built with this in mind and requests are passed from the front end as a Request object which could be stored based upon the requirement.
 
 Please bear in mind that the requirements highlighted that the client is intended to be a prototype and not feature complete and the approach reflects that. 
 
@@ -36,7 +36,7 @@ The Client itself is fairly straight forward consisting of:
 ]
 }`
 
-* A Controller and html (using Thymeleaf and bootstrap), very simplified as the focus on the functionality of the backend and only serves the purpose of providing a way of interacting with the API that is user friendly.
+* A Controller to interact with the front end (using HTML with Thymeleaf for interacting with the spring controller and bootstrap for styles), very simplified using a form submission as the focus on the functionality of the back end and only serves the purpose of providing a way of interacting with the API that is user friendly.
 
 ## Running the Client
 
