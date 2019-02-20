@@ -25,8 +25,6 @@ The Client itself is fairly straight forward consisting of:
 * * A RestClient with a Spring RestTemplate implementation that handles the actual calls to the API
 * * A JsonConverter with a Gson implementation to handle the conversion of the response from the API from json to the model objects
 
-Note: there is a private method called buildPath which uses UriComponentsBuilder provided from Spring Web which should ideally be moved out of the service to somewhere more relevant to follow the Single Responsibility Principle, however I opted for leaving it there to focus on other parts of the application. 
-
 * Model Objects, these can be found in the service -> result package and represent the data that is returned from the Latest API. I opted for using a generic wrapper class called ResultWrapper as this would allow for future calls the other APIs to follow the same structure, it was also to aid with the structure of the returned json, example below:
 
 `{
