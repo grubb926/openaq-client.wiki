@@ -50,7 +50,7 @@ When the app has begun running, go to localhost:8080/cities in a browser. The fo
 
 ![](https://github.com/grubb926/openaq-client/blob/master/src/main/resources/Capture.JPG)
 
-Enter a valid city (bear in mind that the api will expect an exact match, I had added functionality to trim and proper case the incoming String, however that rule only applied to GB city names that the API accepted so it was removed).
+Enter a valid city (bear in mind that the api will expect an exact match, I had added functionality to trim and proper case the incoming String, however that rule only applied to GB city names that the API accepted, in some cases the city names are all upper case for example so it was removed).
 
 Some example valid city names:
 
